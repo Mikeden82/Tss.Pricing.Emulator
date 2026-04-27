@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11716.220 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tss.Pricing.Emulator", "Tss.Pricing.Emulator\Tss.Pricing.Emulator.csproj", "{73032EC7-3E4D-5196-289D-1240F8F8D60D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tss.Pricing.Shared", "Tss.Pricing.Shared\Tss.Pricing.Shared.csproj", "{DDC08B96-AFF6-FB60-77C5-A3D974A4B28D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73032EC7-3E4D-5196-289D-1240F8F8D60D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73032EC7-3E4D-5196-289D-1240F8F8D60D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73032EC7-3E4D-5196-289D-1240F8F8D60D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73032EC7-3E4D-5196-289D-1240F8F8D60D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDC08B96-AFF6-FB60-77C5-A3D974A4B28D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDC08B96-AFF6-FB60-77C5-A3D974A4B28D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDC08B96-AFF6-FB60-77C5-A3D974A4B28D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDC08B96-AFF6-FB60-77C5-A3D974A4B28D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3774971-FA76-421B-AFE4-231B468B54FC}
+	EndGlobalSection
+EndGlobal
